@@ -1,0 +1,1 @@
+Bu klasör model dosyaları ve veritabanı şemalarını tutacak. (örnek: masa.js, urun.js, admin.js, stok.js, recete.js)
